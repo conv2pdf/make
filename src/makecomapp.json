@@ -147,6 +147,22 @@
                     "scope": "modules/convertHtmlToPdf/convertHtmlToPdf.scope.iml.json"
                 }
             },
+            "convertMarkdownToPdf": {
+                "label": "Convert a Markdown file to PDF",
+                "description": "Converts a Markdown file to PDF, laid out as GitHub shows it, with its tables, highlighted code and math.",
+                "moduleType": "action",
+                "actionCrud": "create",
+                "connection": "conv2pdf",
+                "altConnection": null,
+                "codeFiles": {
+                    "communication": "modules/convertMarkdownToPdf/convertMarkdownToPdf.communication.iml.json",
+                    "staticParams": "modules/convertMarkdownToPdf/convertMarkdownToPdf.static-params.iml.json",
+                    "mappableParams": "modules/convertMarkdownToPdf/convertMarkdownToPdf.mappable-params.iml.json",
+                    "interface": "modules/convertMarkdownToPdf/convertMarkdownToPdf.interface.iml.json",
+                    "samples": "modules/convertMarkdownToPdf/convertMarkdownToPdf.samples.iml.json",
+                    "scope": "modules/convertMarkdownToPdf/convertMarkdownToPdf.scope.iml.json"
+                }
+            },
             "convertWebPageToPdf": {
                 "label": "Convert a web page to PDF",
                 "description": "Converts the public web page at an address to PDF, printed as a browser would.",
@@ -499,6 +515,10 @@
                     {
                         "local": "splitPdf",
                         "remote": "splitPdf"
+                    },
+                    {
+                        "local": "convertMarkdownToPdf",
+                        "remote": "convertMarkdownToPdf"
                     }
                 ],
                 "function": [

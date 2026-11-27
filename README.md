@@ -1,6 +1,6 @@
 # Conv2pdf for Make
 
-The [Make](https://www.make.com) app of the [Conv2pdf API](https://conv2pdf.com/en/api/): it converts Word, Excel, PowerPoint, Pages, images, HEIC photos, EPUB e-books, XPS, PostScript and HTML files and web pages to PDF, merges, splits, compresses, numbers and secures PDFs, and converts PDFs to Word, on servers in France.
+The [Make](https://www.make.com) app of the [Conv2pdf API](https://conv2pdf.com/en/api/): it converts Word, Excel, PowerPoint, Pages, images, HEIC photos, EPUB e-books, XPS, PostScript, Markdown and HTML files and web pages to PDF, merges, splits, compresses, numbers and secures PDFs, and converts PDFs to Word, on servers in France.
 
 ## Modules
 
@@ -14,6 +14,7 @@ The [Make](https://www.make.com) app of the [Conv2pdf API](https://conv2pdf.com/
 | | Convert an XPS document to PDF | `xps-to-pdf` |
 | | Convert a PostScript file to PDF | `ps-to-pdf` |
 | | Convert an HTML file to PDF | `html-to-pdf` |
+| | Convert a Markdown file to PDF | `markdown-to-pdf` |
 | | Convert a web page to PDF | `url-to-pdf` |
 | | Convert a PDF to Word | `pdf-to-word` |
 | | Convert a PDF to images | `pdf-to-image` |
@@ -35,7 +36,7 @@ The connection asks for a Conv2pdf API key, created in the Developer tab of the 
 
 ## How it behaves
 
-- The error codes of Conv2pdf decide the Make error type. A problem with the file or the options of the run (`unsupported_content`, `file_too_large`, `pdf_scanned_needs_ocr`, `conversion_failed`...) raises a `DataError`, which Make can keep as an incomplete execution. A file that another module expects, such as an e-book or an XPS document, gets a message that names that module, and `too_many_pages` gives the page count of the document and the limit of the module. A refused web page address gets the reason Conv2pdf gives (`cause`), and a page that answers with an error gets its HTTP status. A revoked key raises `InvalidAccessTokenError`, which deactivates the scenario.
+- The error codes of Conv2pdf decide the Make error type. A problem with the file or the options of the run (`unsupported_content`, `file_too_large`, `pdf_scanned_needs_ocr`, `conversion_failed`...) raises a `DataError`, which Make can keep as an incomplete execution. A file that another module expects, such as an e-book, an XPS document or a Markdown file, gets a message that names that module, a Markdown file that is not UTF-8 gets a message that says so, and `too_many_pages` gives the page count of the document and the limit of the module. A refused web page address gets the reason Conv2pdf gives (`cause`), and a page that answers with an error gets its HTTP status. A revoked key raises `InvalidAccessTokenError`, which deactivates the scenario.
 - Conv2pdf answers `429` both for a used-up quota and for the rate limit: `quota_exceeded` becomes a `RuntimeError`, since retrying cannot help, and `rate_limited` stays a `RateLimitError`, which Make retries after a pause. `5xx` answers such as `503 server_busy` are `ConnectionError`s, which Make retries.
 - The eight modules whose tool opens a protected PDF (Convert a PDF to Word, Convert a PDF to images, Extract pages, Split, Rotate, Add page numbers, Add a watermark, Compress) send the optional **PDF password** field as `password`; the logs hide it, like the API key.
 - The messages are in three custom IML functions, called by the error handling of the Base: `errorMessage` for each Conv2pdf error code, `contentHint` for a file that another module expects, and `urlCause` for a refused web page address (`src/functions`). They are app code, so a new error code gets its message even after the app is approved; the common data only holds the request timeout.

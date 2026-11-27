@@ -10,6 +10,7 @@
             "convertXpsToPdf",
             "convertPostscriptToPdf",
             "convertHtmlToPdf",
+            "convertMarkdownToPdf",
             "convertWebPageToPdf",
             "convertPdfToWord",
             "convertPdfToImages"

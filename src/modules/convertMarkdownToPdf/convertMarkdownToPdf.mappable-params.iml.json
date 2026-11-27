@@ -1,0 +1,18 @@
+[
+    {
+        "name": "fileName",
+        "type": "filename",
+        "label": "File name",
+        "required": true,
+        "semantic": "file:name",
+        "help": "Name of the file, with its extension. For example, `README.md`."
+    },
+    {
+        "name": "data",
+        "type": "buffer",
+        "label": "Data",
+        "required": true,
+        "semantic": "file:data",
+        "help": "Content of the Markdown file to convert, saved as UTF-8, such as a README or the answer of an AI module. It is laid out as GitHub shows it, with its tables, task lists, highlighted code and math. Any text mapped here is read as Markdown."
+    }
+]
