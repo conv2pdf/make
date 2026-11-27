@@ -7,3 +7,5 @@
 - A file that another module expects, such as an XPS document, a PostScript file or an HTML file, gets a message that names that module.
 - A document with too many pages gets a message with its page count and the limit of the module, when Conv2pdf returns them.
 - The errors of the new tools get their own messages: a refused web page address says why, and a page that answers with an error gives its HTTP status.
+- The error messages moved from the common data, which Make locks once an app is approved, to three custom IML functions: `errorMessage`, `contentHint` and `urlCause`. The messages are unchanged; a refused web page address whose cause has no message no longer leaves a double space before the error code.
+- The app is named Conv2pdf in Make, and its description lists e-books, XPS, PostScript, HTML files, web pages and splitting. The deploy script now sends the name and description of `app.json`, which only the creation of the app sent.

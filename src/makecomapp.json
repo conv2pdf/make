@@ -372,7 +372,29 @@
                 }
             }
         },
-        "function": {},
+        "function": {
+            "errorMessage": {
+                "label": "errorMessage",
+                "codeFiles": {
+                    "code": "functions/errorMessage/errorMessage.iml.js",
+                    "test": "functions/errorMessage/errorMessage.test.js"
+                }
+            },
+            "contentHint": {
+                "label": "contentHint",
+                "codeFiles": {
+                    "code": "functions/contentHint/contentHint.iml.js",
+                    "test": "functions/contentHint/contentHint.test.js"
+                }
+            },
+            "urlCause": {
+                "label": "urlCause",
+                "codeFiles": {
+                    "code": "functions/urlCause/urlCause.iml.js",
+                    "test": "functions/urlCause/urlCause.test.js"
+                }
+            }
+        },
         "rpc": {},
         "webhook": {}
     },
@@ -479,7 +501,20 @@
                         "remote": "splitPdf"
                     }
                 ],
-                "function": [],
+                "function": [
+                    {
+                        "local": "errorMessage",
+                        "remote": "errorMessage"
+                    },
+                    {
+                        "local": "contentHint",
+                        "remote": "contentHint"
+                    },
+                    {
+                        "local": "urlCause",
+                        "remote": "urlCause"
+                    }
+                ],
                 "rpc": [],
                 "webhook": []
             },
