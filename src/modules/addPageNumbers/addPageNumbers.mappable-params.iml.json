@@ -23,7 +23,7 @@
         "default": "full",
         "options": [
             {
-                "label": "Page X of N",
+                "label": "X / N (for example 3 / 12)",
                 "value": "full"
             },
             {

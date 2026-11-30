@@ -9,4 +9,5 @@
 - A document with too many pages gets a message with its page count and the limit of the module, when Conv2pdf returns them.
 - The errors of the new tools get their own messages: a refused web page address says why, and a page that answers with an error gives its HTTP status.
 - The error messages moved from the common data, which Make locks once an app is approved, to three custom IML functions: `errorMessage`, `contentHint` and `urlCause`. The messages are unchanged; a refused web page address whose cause has no message no longer leaves a double space before the error code.
+- Add page numbers to a PDF: the format that writes the total is labelled X / N (for example 3 / 12), which is what the module writes. It said Page X of N.
 - The app is named Conv2pdf in Make, and its description lists e-books, XPS, PostScript, HTML files, web pages and splitting. The deploy script now sends the name and description of `app.json`, which only the creation of the app sent.
