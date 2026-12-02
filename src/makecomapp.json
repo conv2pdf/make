@@ -213,7 +213,7 @@
             },
             "mergePdfs": {
                 "label": "Merge PDFs",
-                "description": "Combines several PDFs into one, in the order of the list. The Dev plan merges 2 PDFs at a time, paid plans up to 20.",
+                "description": "Combines several PDFs into one, in the order of the list. 2 PDFs at a time during the free trial, up to 20 from the first pack.",
                 "moduleType": "action",
                 "actionCrud": "create",
                 "connection": "conv2pdf",
@@ -357,7 +357,7 @@
             },
             "getQuota": {
                 "label": "Get quota",
-                "description": "Returns the plan, the conversions used and the limits of the API key. Uses no conversion.",
+                "description": "Returns the balance of the API key, the conversions used and the date until which they are valid. Uses no conversion.",
                 "moduleType": "action",
                 "actionCrud": "read",
                 "connection": "conv2pdf",

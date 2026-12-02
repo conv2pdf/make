@@ -41,8 +41,6 @@
                     "used": "{{temp.quota.used}}",
                     "soft_cap_limit": "{{temp.quota.soft_cap_limit}}",
                     "status": "{{temp.quota.status}}",
-                    "period_end": "{{if(temp.quota.period_end, parseDate(temp.quota.period_end, 'x'), undefined)}}",
-                    "quota_period_end": "{{if(temp.quota.quota_period_end, parseDate(temp.quota.quota_period_end, 'x'), undefined)}}",
                     "credits_expire_at": "{{if(temp.quota.credits_expire_at, parseDate(temp.quota.credits_expire_at, 'x'), undefined)}}"
                 }
             }

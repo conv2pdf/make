@@ -52,19 +52,9 @@
                 "label": "Status"
             },
             {
-                "name": "period_end",
-                "type": "date",
-                "label": "Billing period end"
-            },
-            {
-                "name": "quota_period_end",
-                "type": "date",
-                "label": "Quota reset date"
-            },
-            {
                 "name": "credits_expire_at",
                 "type": "date",
-                "label": "Trial credits expiry date"
+                "label": "Valid until"
             }
         ]
     }
