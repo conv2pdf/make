@@ -20,7 +20,7 @@ Every module but Convert a web page to PDF takes a file from a previous module, 
 - **Get quota** returns the balance of the API key, the conversions used and the date until which they are valid.
 - **Make an API call** sends any request to the [Conv2pdf API](https://conv2pdf.com/en/api/docs/) with your connection.
 
-The modules that read a PDF, except Merge PDFs, have a **PDF password** field for a PDF that asks for a password to open. The result has no password. A Pages document must keep its `.pages` name: only the name tells it from a Numbers spreadsheet, which Conv2pdf does not convert, like Keynote presentations.
+The modules that read a PDF, except Merge PDFs, have a **PDF password** field for a PDF that asks for a password to open. The result has no password. A Pages document must keep its `.pages` name and a Numbers spreadsheet its `.numbers` name: only the name tells them apart. A Numbers spreadsheet comes out as its tables only, without its charts, images or text boxes. Keynote presentations are not converted.
 
 To merge PDFs that come from several bundles, collect them with an **Array aggregator** and map the array to **PDFs**.
 

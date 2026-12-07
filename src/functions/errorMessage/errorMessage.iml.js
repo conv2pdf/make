@@ -49,6 +49,7 @@ function errorMessage(code) {
         ps_blank_output: "This PostScript file draws no page: a file that only holds a font or a library of procedures, or whose program fails, produces none.",
         html_blank_output: "This HTML file prints as a blank page: nothing in it is drawn when printed. It may be empty, or hide its content for printing.",
         markdown_blank_output: "This Markdown file has nothing to lay out: it is empty, or holds only its front matter.",
+        numbers_no_table: "This Numbers file contains no table, and Conv2pdf converts only the tables of a Numbers file. For its charts, images and text boxes, open it in Numbers and choose File > Export To > PDF.",
         invalid_url: "This web page address cannot be converted.",
         url_unreachable: "The web page could not be reached. Check the address, and that the site is online and public.",
         url_http_error: "The web page answered with an error. Check that the address opens in a browser without signing in: Conv2pdf opens the page without a session.",

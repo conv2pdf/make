@@ -4,6 +4,14 @@ it('names the module that takes the detected file', () => {
     assert.strictEqual(contentHint('markdown'), 'This file is a Markdown document: use the Convert a Markdown file to PDF module.');
 });
 
+it('names the extensions of the Apple documents that Conv2pdf converts', () => {
+    assert.strictEqual(
+        contentHint('iwork'),
+        'Conv2pdf converts Apple Pages documents and Numbers spreadsheets, named with their .pages or .numbers extension.'
+    );
+    assert.strictEqual(contentHint('iwork_numbers'), '');
+});
+
 it('asks for UTF-8 when a Markdown file is not', () => {
     assert.strictEqual(
         contentHint('text_encoding'),
