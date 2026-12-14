@@ -1,6 +1,6 @@
-// Why Conv2pdf refuses a web page address, from the `cause` field of `invalid_url`. An
-// empty string for a cause without a message.
 function urlCause(cause) {
+    // Why Conv2pdf refuses a web page address, from the `cause` field of `invalid_url`. An
+    // empty string for a cause without a message.
     const causes = {
         malformed: "Write the full address, starting with https:// or http://.",
         scheme: "Only http and https addresses can be converted.",

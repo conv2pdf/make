@@ -1,7 +1,7 @@
-// The message for the `detected_type` field that Conv2pdf adds to `unsupported_content`:
-// a file that another module expects, or a Markdown file that is not UTF-8. An empty
-// string for any other type, so that the Base falls back on the message of the error code.
 function contentHint(detectedType) {
+    // The message for the `detected_type` field that Conv2pdf adds to `unsupported_content`:
+    // a file that another module expects, or a Markdown file that is not UTF-8. An empty
+    // string for any other type, so that the Base falls back on the message of the error code.
     const hints = {
         epub: "This file is an EPUB e-book: use the Convert an e-book to PDF module.",
         xps: "This file is an XPS document: use the Convert an XPS document to PDF module.",

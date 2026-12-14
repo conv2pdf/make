@@ -1,7 +1,7 @@
-// The message for a Conv2pdf error code about the file sent or the web page asked for: what
-// it holds, its password, its pages. An empty string for any other code, so that the Base
-// falls back on errorMessage.
 function fileErrorMessage(code) {
+    // The message for a Conv2pdf error code about the file sent or the web page asked for: what
+    // it holds, its password, its pages. An empty string for any other code, so that the Base
+    // falls back on errorMessage.
     const messages = {
         unsupported_content: "The file does not match this module. Conv2pdf checks the content of the file, not only its name.",
         unsupported_media_type: "Conv2pdf does not accept this type of file for this module.",

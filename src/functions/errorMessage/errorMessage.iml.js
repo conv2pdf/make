@@ -1,8 +1,8 @@
-// The message for a Conv2pdf error code (the `error` field of an error answer) about the
-// account, the quota, the request or the conversion. The error handling of the Base calls it
-// for every error, with or without a code, after fileErrorMessage, which covers the codes
-// about the file or the web page: Make accepts at most 5,000 characters per function.
 function errorMessage(code) {
+    // The message for a Conv2pdf error code (the `error` field of an error answer) about the
+    // account, the quota, the request or the conversion. The error handling of the Base calls it
+    // for every error, with or without a code, after fileErrorMessage, which covers the codes
+    // about the file or the web page: Make accepts at most 5,000 characters per function.
     const messages = {
         missing_bearer_token: "The request has no Conv2pdf API key.",
         invalid_api_key: "The Conv2pdf API key is invalid or has been revoked. Create a key in the Developer tab of your Conv2pdf dashboard and update the connection.",
