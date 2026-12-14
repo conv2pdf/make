@@ -396,6 +396,13 @@
                     "test": "functions/errorMessage/errorMessage.test.js"
                 }
             },
+            "fileErrorMessage": {
+                "label": "fileErrorMessage",
+                "codeFiles": {
+                    "code": "functions/fileErrorMessage/fileErrorMessage.iml.js",
+                    "test": "functions/fileErrorMessage/fileErrorMessage.test.js"
+                }
+            },
             "contentHint": {
                 "label": "contentHint",
                 "codeFiles": {
@@ -525,6 +532,10 @@
                     {
                         "local": "errorMessage",
                         "remote": "errorMessage"
+                    },
+                    {
+                        "local": "fileErrorMessage",
+                        "remote": "fileErrorMessage"
                     },
                     {
                         "local": "contentHint",
