@@ -425,13 +425,13 @@
         {
             "label": "Make",
             "baseUrl": "https://eu1.make.com/api",
-            "appId": "conv2pdf-zcmy9m",
+            "appId": "conv2pdf",
             "appVersion": 1,
             "idMapping": {
                 "connection": [
                     {
                         "local": "conv2pdf",
-                        "remote": "conv2pdf-zcmy9m"
+                        "remote": "conv2pdf"
                     }
                 ],
                 "module": [
